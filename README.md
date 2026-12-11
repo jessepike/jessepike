@@ -1,8 +1,6 @@
-I'm Jesse. I have an insatiable curiosity to explore what's possible and a burning passion to add value. I've been feeling my way around the tech space for a while and have never felt more invigorated about what's possible.
+I'm Jesse Pike, an applied AI and security architect. 30 years in tech and 25 in security: founder, bank CIO and CISO, enterprise security architect, and security GTM lead at a global systems integrator.
 
-I've spent 30 years in tech and 25 in security. I've started companies, served as a bank CIO and CISO, worked as an enterprise security architect, and led security go-to-market at NTT, where I owned the global security advisory portfolio for infrastructure, cloud and OT security.
-
-I help organizations put AI to work safely: decide the outcomes they need, build the programs and agent workflows to reach them, and keep the evidence that shows they got there. Since mid-2024 I've been hands-on with applied AI, building multi-agent pipelines and governance tooling across Anthropic, OpenAI and Gemini. My current focus is outcomes to evidence: tying each security outcome to the evidence that shows it was achieved.
+I help organizations put AI to work safely and prove it: decide the outcomes they need, build the programs and agent workflows to reach them, and keep the evidence that shows they got there. Since mid-2024 I've built agent workflows, multi-agent pipelines and governance tooling on Anthropic, OpenAI and Gemini, mostly by directing AI coding agents.
 
 ### Live work
 
