@@ -8,6 +8,7 @@ I help organizations put AI to work safely and prove it: decide the outcomes the
 - **Agentic Governance Framework**: [agf.jessepike.dev](https://agf.jessepike.dev) ([code](https://github.com/jessepike/agf)). A practitioner's map for governing AI agents across NIST, OWASP, CSA, ISO and the EU AI Act, with proposals where those sources are thin.
 - **Security Market Pulse**: [securitymarketpulse.com](https://securitymarketpulse.com) ([code](https://github.com/jessepike/sec-market)). Automated, facts-only tracker of publicly reported security-market events that checks selected financial figures against SEC filings.
 - **DecisionOps**: [github.com/jessepike/decision-ops](https://github.com/jessepike/decision-ops). Zero-dependency Node.js protocol, policy engine, hash-chained ledger and draft-only MCP server tying human decisions to verified execution outcomes.
+- **Agent Board**: [github.com/jessepike/agent-board](https://github.com/jessepike/agent-board). Local-first multi-model council board where Claude, Codex and Gemini deliberate through server-enforced Blind Rounds, cross-provider critique, trust-zone ACLs and structured escalation.
 - **Claude-Codex Handoff**: [github.com/jessepike/claude-codex-handoff](https://github.com/jessepike/claude-codex-handoff). Claude Code plugin that runs Claude and Codex together. Claude writes the spec and reviews the diff and tests; Codex implements.
 
 CISSP, CISM, CRISC, CISA
